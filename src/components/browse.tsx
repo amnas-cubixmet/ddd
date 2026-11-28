@@ -24,7 +24,7 @@ const outdoor: Listing[] = publishedProducts.map(p => ({
   key: p.slug, slug: p.slug, name: p.name, category: p.categories[0],
   categoryName: catalogueCategories.find(c => c.slug === p.categories[0])?.name ?? "LED lighting",
   brand: p.model?.brand, watts: p.wattages?.[0], description: p.description,
-  image: p.images[0], href: paths.product(p.slug), enquiry: "/contact?product=" + p.slug,
+  reference: p.images[0].representative, image: p.images[0], href: paths.product(p.slug), enquiry: "/contact?product=" + p.slug,
 }));
 const indoor = (items: readonly ArchitectureItem[], separate: boolean): Listing[] => items.map(p => ({
   key: "architectural-" + p.slug, slug: p.slug, name: p.name,

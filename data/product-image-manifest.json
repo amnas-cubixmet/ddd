@@ -4,12 +4,12 @@
   "sourceTree": "ae2bcc6669bf5512ddaa1cf215a304e5978e8990",
   "confirmedProducts": 40,
   "targetImages": 120,
-  "completedImages": 0,
+  "completedImages": 124,
   "referenceFileCount": 149,
   "standard": {
     "background": "#002652",
     "width": 1600,
-    "height": 1600,
+    "height": 1200,
     "format": "webp",
     "colorSpace": "sRGB"
   },
@@ -24,21 +24,30 @@
         "public/images/products/fixture-photos/deep-reflector-3.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "alternate views visually inspected; primary not retrieved",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/deep-reflector/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/deep-reflector/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/deep-reflector/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/deep-reflector/01.webp",
         "public/images/products/catalogue/deep-reflector/02.webp",
-        "public/images/products/catalogue/deep-reflector/03.webp"
+        "public/images/products/catalogue/deep-reflector/03.webp",
+        "public/images/products/catalogue/deep-reflector/04.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 108448,
+        "02.webp": 64448,
+        "03.webp": 131740,
+        "04.webp": 93866
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Panel Light",
@@ -48,21 +57,28 @@
         "public/images/products/fixture-photos/led-panel-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/panel-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/panel-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/panel-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/panel-light/01.webp",
         "public/images/products/catalogue/panel-light/02.webp",
         "public/images/products/catalogue/panel-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 51364,
+        "02.webp": 25370,
+        "03.webp": 78456
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OFL-ORON · 30 W",
@@ -74,21 +90,28 @@
         "public/images/products/fixture-photos/oron-30-3.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/oron-30/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/oron-30/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/oron-30/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/oron-30/01.webp",
         "public/images/products/catalogue/oron-30/02.webp",
         "public/images/products/catalogue/oron-30/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 116132,
+        "02.webp": 53160,
+        "03.webp": 110154
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OFL-ORON · 50 W",
@@ -101,21 +124,28 @@
         "public/images/products/fixture-photos/oron-50-4.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/oron-50/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/oron-50/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/oron-50/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/oron-50/01.webp",
         "public/images/products/catalogue/oron-50/02.webp",
         "public/images/products/catalogue/oron-50/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 110800,
+        "02.webp": 38192,
+        "03.webp": 108120
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OFL-ORON · 100 W",
@@ -128,21 +158,28 @@
         "public/images/products/fixture-photos/oron-100-4.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/oron-100/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/oron-100/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/oron-100/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/oron-100/01.webp",
         "public/images/products/catalogue/oron-100/02.webp",
         "public/images/products/catalogue/oron-100/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 99010,
+        "02.webp": 31262,
+        "03.webp": 96824
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OFL-GlowBee · 150 W",
@@ -155,21 +192,28 @@
         "public/images/products/fixture-photos/glowbee-150-4.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/glowbee-150/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/glowbee-150/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/glowbee-150/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/glowbee-150/01.webp",
         "public/images/products/catalogue/glowbee-150/02.webp",
         "public/images/products/catalogue/glowbee-150/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 99856,
+        "02.webp": 39226,
+        "03.webp": 88216
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OFL-GlowBee · 200 W",
@@ -183,21 +227,28 @@
         "public/images/products/fixture-photos/glowbee-200-5.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/glowbee-200/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/glowbee-200/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/glowbee-200/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/glowbee-200/01.webp",
         "public/images/products/catalogue/glowbee-200/02.webp",
         "public/images/products/catalogue/glowbee-200/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 120730,
+        "02.webp": 37050,
+        "03.webp": 158454
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli VIMIO15D150 · 150 W",
@@ -211,21 +262,28 @@
         "public/images/products/fixture-photos/vimio-150-5.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/vimio-150/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/vimio-150/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/vimio-150/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/vimio-150/01.webp",
         "public/images/products/catalogue/vimio-150/02.webp",
         "public/images/products/catalogue/vimio-150/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 146864,
+        "02.webp": 46288,
+        "03.webp": 140212
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OSL-NEONA · 18 W",
@@ -238,21 +296,28 @@
         "public/images/products/fixture-photos/neona-18-4.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/neona-18/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/neona-18/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/neona-18/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/neona-18/01.webp",
         "public/images/products/catalogue/neona-18/02.webp",
         "public/images/products/catalogue/neona-18/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 59528,
+        "02.webp": 21850,
+        "03.webp": 46298
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OSL-NEONA · 24 W",
@@ -263,21 +328,28 @@
         "public/images/products/fixture-photos/neona-24-2.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/neona-24/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/neona-24/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/neona-24/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/neona-24/01.webp",
         "public/images/products/catalogue/neona-24/02.webp",
         "public/images/products/catalogue/neona-24/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 88320,
+        "02.webp": 21394,
+        "03.webp": 59126
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OSL-NEONA · 36 W",
@@ -291,21 +363,28 @@
         "public/images/products/fixture-photos/neona-36-5.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/neona-36/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/neona-36/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/neona-36/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/neona-36/01.webp",
         "public/images/products/catalogue/neona-36/02.webp",
         "public/images/products/catalogue/neona-36/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 121086,
+        "02.webp": 15220,
+        "03.webp": 89356
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OSL-NEONA · 50 W",
@@ -318,21 +397,28 @@
         "public/images/products/fixture-photos/neona-50-4.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/neona-50/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/neona-50/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/neona-50/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/neona-50/01.webp",
         "public/images/products/catalogue/neona-50/02.webp",
         "public/images/products/catalogue/neona-50/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 102278,
+        "02.webp": 15404,
+        "03.webp": 61264
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OSL-NEONA · 100 W",
@@ -345,21 +431,28 @@
         "public/images/products/fixture-photos/neona-100-4.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/neona-100/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/neona-100/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/neona-100/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/neona-100/01.webp",
         "public/images/products/catalogue/neona-100/02.webp",
         "public/images/products/catalogue/neona-100/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 89120,
+        "02.webp": 17534,
+        "03.webp": 51088
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OSL-NOVAPRO · 50 W",
@@ -375,21 +468,28 @@
         "public/images/products/fixture-photos/novapro-50-7.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/novapro-50/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/novapro-50/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/novapro-50/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/novapro-50/01.webp",
         "public/images/products/catalogue/novapro-50/02.webp",
         "public/images/products/catalogue/novapro-50/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 112288,
+        "02.webp": 31034,
+        "03.webp": 80524
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Oreli OSL-NOVAPRO · 100 W",
@@ -403,21 +503,28 @@
         "public/images/products/fixture-photos/novapro-100-5.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/novapro-100/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/novapro-100/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/novapro-100/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/novapro-100/01.webp",
         "public/images/products/catalogue/novapro-100/02.webp",
         "public/images/products/catalogue/novapro-100/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 138344,
+        "02.webp": 38394,
+        "03.webp": 100766
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Black round fixture with exposed LED board",
@@ -434,21 +541,28 @@
         "public/images/products/fixture-photos/round-black-exposed-8.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/round-black-exposed/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/round-black-exposed/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/round-black-exposed/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/round-black-exposed/01.webp",
         "public/images/products/catalogue/round-black-exposed/02.webp",
         "public/images/products/catalogue/round-black-exposed/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 182820,
+        "02.webp": 62940,
+        "03.webp": 164294
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Black round fixture with grouped lens modules",
@@ -469,21 +583,30 @@
         "public/images/products/fixture-photos/round-black-grouped-12.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/round-black-grouped/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/round-black-grouped/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/round-black-grouped/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/round-black-grouped/01.webp",
         "public/images/products/catalogue/round-black-grouped/02.webp",
-        "public/images/products/catalogue/round-black-grouped/03.webp"
+        "public/images/products/catalogue/round-black-grouped/03.webp",
+        "public/images/products/catalogue/round-black-grouped/04.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 210260,
+        "02.webp": 55368,
+        "03.webp": 130290,
+        "04.webp": 201004
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Black bracket-mounted multi-lens fixture",
@@ -501,21 +624,28 @@
         "public/images/products/fixture-photos/round-black-multilens-9.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/round-black-multilens/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/round-black-multilens/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/round-black-multilens/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/round-black-multilens/01.webp",
         "public/images/products/catalogue/round-black-multilens/02.webp",
         "public/images/products/catalogue/round-black-multilens/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 184420,
+        "02.webp": 52632,
+        "03.webp": 106912
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Silver bracket-mounted multi-lens fixture",
@@ -533,21 +663,30 @@
         "public/images/products/fixture-photos/round-silver-multilens-9.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/round-silver-multilens/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/round-silver-multilens/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/round-silver-multilens/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/round-silver-multilens/01.webp",
         "public/images/products/catalogue/round-silver-multilens/02.webp",
-        "public/images/products/catalogue/round-silver-multilens/03.webp"
+        "public/images/products/catalogue/round-silver-multilens/03.webp",
+        "public/images/products/catalogue/round-silver-multilens/04.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 170892,
+        "02.webp": 84878,
+        "03.webp": 195578,
+        "04.webp": 160426
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Silver round LED fixture",
@@ -563,21 +702,28 @@
         "public/images/products/fixture-photos/round-silver-face-7.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/round-silver-face/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/round-silver-face/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/round-silver-face/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/round-silver-face/01.webp",
         "public/images/products/catalogue/round-silver-face/02.webp",
         "public/images/products/catalogue/round-silver-face/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 153078,
+        "02.webp": 59374,
+        "03.webp": 117870
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Round reflector with grouped lenses",
@@ -595,21 +741,28 @@
         "public/images/products/fixture-photos/reflector-grouped-9.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/reflector-grouped/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/reflector-grouped/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/reflector-grouped/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/reflector-grouped/01.webp",
         "public/images/products/catalogue/reflector-grouped/02.webp",
         "public/images/products/catalogue/reflector-grouped/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 243596,
+        "02.webp": 55392,
+        "03.webp": 155548
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Round reflector with exposed LED board",
@@ -624,21 +777,28 @@
         "public/images/products/fixture-photos/reflector-exposed-6.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/reflector-exposed/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/reflector-exposed/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/reflector-exposed/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/reflector-exposed/01.webp",
         "public/images/products/catalogue/reflector-exposed/02.webp",
         "public/images/products/catalogue/reflector-exposed/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 179938,
+        "02.webp": 57500,
+        "03.webp": 133400
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Large round reflector with dark inner ring",
@@ -653,21 +813,28 @@
         "public/images/products/fixture-photos/reflector-dark-ring-6.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/reflector-dark-ring/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/reflector-dark-ring/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/reflector-dark-ring/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/reflector-dark-ring/01.webp",
         "public/images/products/catalogue/reflector-dark-ring/02.webp",
         "public/images/products/catalogue/reflector-dark-ring/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 215224,
+        "02.webp": 58434,
+        "03.webp": 129410
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Single-bar modular LED fixture",
@@ -681,21 +848,30 @@
         "public/images/products/fixture-photos/linear-single-5.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/linear-single/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/linear-single/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/linear-single/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/linear-single/01.webp",
         "public/images/products/catalogue/linear-single/02.webp",
-        "public/images/products/catalogue/linear-single/03.webp"
+        "public/images/products/catalogue/linear-single/03.webp",
+        "public/images/products/catalogue/linear-single/04.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 123912,
+        "02.webp": 59594,
+        "03.webp": 149464,
+        "04.webp": 110658
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Dual-bar modular LED fixture",
@@ -707,21 +883,28 @@
         "public/images/products/fixture-photos/linear-dual-3.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "reference-based",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/linear-dual/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/linear-dual/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/linear-dual/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/linear-dual/01.webp",
         "public/images/products/catalogue/linear-dual/02.webp",
         "public/images/products/catalogue/linear-dual/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 183812,
+        "02.webp": 61530,
+        "03.webp": 150326
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Recessed Downlight",
@@ -731,21 +914,28 @@
         "public/images/products/fixture-photos/led-recessed-downlight.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/recessed-downlight/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/recessed-downlight/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/recessed-downlight/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/recessed-downlight/01.webp",
         "public/images/products/catalogue/recessed-downlight/02.webp",
         "public/images/products/catalogue/recessed-downlight/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 126088,
+        "02.webp": 117446,
+        "03.webp": 119672
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Surface Downlight",
@@ -755,21 +945,28 @@
         "public/images/products/fixture-photos/led-surface-downlight.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/surface-downlight/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/surface-downlight/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/surface-downlight/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/surface-downlight/01.webp",
         "public/images/products/catalogue/surface-downlight/02.webp",
         "public/images/products/catalogue/surface-downlight/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 119882,
+        "02.webp": 111684,
+        "03.webp": 57442
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED COB Spotlight",
@@ -779,21 +976,28 @@
         "public/images/products/fixture-photos/led-cob-spotlight.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/cob-spotlight/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/cob-spotlight/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/cob-spotlight/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/cob-spotlight/01.webp",
         "public/images/products/catalogue/cob-spotlight/02.webp",
         "public/images/products/catalogue/cob-spotlight/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 142800,
+        "02.webp": 97580,
+        "03.webp": 89908
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Track Light",
@@ -803,21 +1007,28 @@
         "public/images/products/fixture-photos/led-track-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/track-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/track-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/track-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/track-light/01.webp",
         "public/images/products/catalogue/track-light/02.webp",
         "public/images/products/catalogue/track-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 139348,
+        "02.webp": 147682,
+        "03.webp": 53818
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Magnetic Track Light",
@@ -827,21 +1038,28 @@
         "public/images/products/fixture-photos/magnetic-track-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/magnetic-track-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/magnetic-track-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/magnetic-track-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/magnetic-track-light/01.webp",
         "public/images/products/catalogue/magnetic-track-light/02.webp",
         "public/images/products/catalogue/magnetic-track-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 145022,
+        "02.webp": 64102,
+        "03.webp": 117754
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Linear Light",
@@ -851,21 +1069,28 @@
         "public/images/products/fixture-photos/led-linear-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/linear-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/linear-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/linear-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/linear-light/01.webp",
         "public/images/products/catalogue/linear-light/02.webp",
         "public/images/products/catalogue/linear-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 56040,
+        "02.webp": 21506,
+        "03.webp": 39758
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "Suspended Linear Light",
@@ -875,21 +1100,28 @@
         "public/images/products/fixture-photos/suspended-linear-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/suspended-linear-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/suspended-linear-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/suspended-linear-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/suspended-linear-light/01.webp",
         "public/images/products/catalogue/suspended-linear-light/02.webp",
         "public/images/products/catalogue/suspended-linear-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 33060,
+        "02.webp": 14124,
+        "03.webp": 40434
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Pendant Light",
@@ -899,21 +1131,28 @@
         "public/images/products/fixture-photos/led-pendant-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/pendant-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/pendant-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/pendant-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/pendant-light/01.webp",
         "public/images/products/catalogue/pendant-light/02.webp",
         "public/images/products/catalogue/pendant-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 57826,
+        "02.webp": 38812,
+        "03.webp": 39704
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Wall Washer",
@@ -923,21 +1162,28 @@
         "public/images/products/fixture-photos/led-wall-washer.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/wall-washer/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/wall-washer/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/wall-washer/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/wall-washer/01.webp",
         "public/images/products/catalogue/wall-washer/02.webp",
         "public/images/products/catalogue/wall-washer/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 99826,
+        "02.webp": 41504,
+        "03.webp": 62002
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Strip Light",
@@ -947,21 +1193,28 @@
         "public/images/products/fixture-photos/led-strip-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/strip-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/strip-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/strip-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/strip-light/01.webp",
         "public/images/products/catalogue/strip-light/02.webp",
         "public/images/products/catalogue/strip-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 49086,
+        "02.webp": 21478,
+        "03.webp": 59078
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Profile Light",
@@ -971,21 +1224,28 @@
         "public/images/products/fixture-photos/led-profile-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/profile-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/profile-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/profile-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/profile-light/01.webp",
         "public/images/products/catalogue/profile-light/02.webp",
         "public/images/products/catalogue/profile-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 62890,
+        "02.webp": 32562,
+        "03.webp": 61218
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Adjustable Spotlight",
@@ -995,21 +1255,28 @@
         "public/images/products/fixture-photos/led-adjustable-spotlight.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/adjustable-spotlight/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/adjustable-spotlight/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/adjustable-spotlight/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/adjustable-spotlight/01.webp",
         "public/images/products/catalogue/adjustable-spotlight/02.webp",
         "public/images/products/catalogue/adjustable-spotlight/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 110526,
+        "02.webp": 73394,
+        "03.webp": 78038
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Grille Light",
@@ -1019,21 +1286,28 @@
         "public/images/products/fixture-photos/led-grille-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/grille-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/grille-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/grille-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/grille-light/01.webp",
         "public/images/products/catalogue/grille-light/02.webp",
         "public/images/products/catalogue/grille-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 114756,
+        "02.webp": 70410,
+        "03.webp": 88478
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Ceiling Light",
@@ -1043,21 +1317,28 @@
         "public/images/products/fixture-photos/led-ceiling-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/ceiling-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/ceiling-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/ceiling-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/ceiling-light/01.webp",
         "public/images/products/catalogue/ceiling-light/02.webp",
         "public/images/products/catalogue/ceiling-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 57542,
+        "02.webp": 43640,
+        "03.webp": 84566
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     },
     {
       "name": "LED Cylinder Light",
@@ -1067,21 +1348,28 @@
         "public/images/products/fixture-photos/led-cylinder-light.webp"
       ],
       "referenceAvailability": "present-in-repository",
-      "referenceIdentityReview": "pending",
+      "referenceIdentityReview": "Available source views reviewed; generated angles marked representative",
       "imageGenerationType": "representative",
-      "primaryImagePath": null,
-      "secondaryImagePath": null,
-      "thirdImagePath": null,
+      "primaryImagePath": "public/images/products/catalogue/cylinder-light/01.webp",
+      "secondaryImagePath": "public/images/products/catalogue/cylinder-light/02.webp",
+      "thirdImagePath": "public/images/products/catalogue/cylinder-light/03.webp",
       "targetPaths": [
         "public/images/products/catalogue/cylinder-light/01.webp",
         "public/images/products/catalogue/cylinder-light/02.webp",
         "public/images/products/catalogue/cylinder-light/03.webp"
       ],
-      "imageDimensions": null,
-      "imageFileSizes": null,
-      "qualityControlStatus": "pending",
-      "websiteIntegrationStatus": "pending",
-      "completionStatus": "pending"
+      "imageDimensions": {
+        "width": 1600,
+        "height": 1200
+      },
+      "imageFileSizes": {
+        "01.webp": 113236,
+        "02.webp": 74598,
+        "03.webp": 59750
+      },
+      "qualityControlStatus": "reviewed",
+      "websiteIntegrationStatus": "integrated",
+      "completionStatus": "complete"
     }
   ]
 }

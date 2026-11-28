@@ -81,7 +81,6 @@ export function Gallery({
         </>}
       </div>
       <span className="sr-only" aria-live="polite">Image {index + 1} of {images.length}: {image.label}</span>
-      {image.representative && <p className="product-photo-caption">Representative imagery</p>}
       {multiple && (
         <div className={`gallery-controls ${styles.rail}`} ref={rail} role="group" aria-label="Image gallery">
           {images.map((view, position) => (
@@ -97,6 +96,7 @@ export function Gallery({
           ))}
         </div>
       )}
+      {image.representative && <p className="product-photo-caption">Representative product view</p>}
     </div>
   );
 }

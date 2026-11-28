@@ -1237,7 +1237,8 @@ textarea::placeholder {
 .button:hover, .button-primary { background: var(--accent); color: var(--white); border-color: var(--accent); }
 .button-primary:hover { background: var(--deep-navy); color: var(--white); border-color: var(--deep-navy); }
 .media-card { background: var(--white); }
-.image-link, .product-card .image-link, .product-gallery-image { background: var(--cloud); }
+.image-link { background: var(--cloud); }
+.product-card .image-link, .product-gallery-image { background: #002652; }
 .filter-pills button[aria-pressed="true"] { background: var(--sky); border-color: var(--accent); color: var(--deep-navy); }
 .quote-banner { background: var(--sky); }
 .enquiry-field :is(input, select, textarea):focus { border-color: var(--bharat-blue); }

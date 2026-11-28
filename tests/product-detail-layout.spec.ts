@@ -7,14 +7,14 @@ test("shared detail layout preserves gallery, enquiry, and mobile widths", async
     await expect(detail.getByRole("heading", { level: 1 })).toHaveCount(1);
     await expect(detail.getByRole("link", { name: "Request a quote" })).toBeVisible();
     await expect(detail.getByRole("link", { name: "WhatsApp enquiry" })).toBeVisible();
-    for (const width of [320, 375, 390, 768, 1440]) {
+    for (const width of [320, 360, 375, 390, 430, 600, 768, 1024, 1280, 1440, 1920]) {
       await page.setViewportSize({ width, height: 900 });
       expect(await detail.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(" ").length)).toBe(width <= 805 ? 1 : 2);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-      await expect(detail.locator(".product-gallery-image img")).toHaveCSS("object-fit", "cover");
+      await expect(detail.locator(".product-gallery-image img")).toHaveCSS("object-fit", "contain");
       if (width <= 805) {
         const gallery = await detail.locator(".product-gallery-image").boundingBox();
-        expect(Math.abs(gallery!.width - gallery!.height)).toBeLessThanOrEqual(2);
+        expect(Math.abs(gallery!.width * 0.75 - gallery!.height)).toBeLessThanOrEqual(2);
         const order = await Promise.all([
           detail.locator(".product-gallery").boundingBox(),
           detail.locator(".detail-copy").boundingBox(),

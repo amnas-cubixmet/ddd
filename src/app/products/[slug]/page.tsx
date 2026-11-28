@@ -129,6 +129,12 @@ export default async function ProductPage({ params }: Params) {
           {specs.length > 0 && photographed && (
             <p>Ask for the exact datasheet and current availability. Confirm light output, electrical requirements, mounting and any project-specific ratings before ordering.</p>
           )}
+          {item.sourcePhotos && item.sourcePhotos.length > 0 && (
+            <details className={detailStyles.sourcePhotos}>
+              <summary>Original fixture photographs ({item.sourcePhotos.length})</summary>
+              <ul>{item.sourcePhotos.map(photo => <li key={photo.src}><a href={photo.src}>{photo.label}</a></li>)}</ul>
+            </details>
+          )}
           {downloads.length > 0 && (
             <div className="product-detail-actions">
               {downloads.map(({ href, label }) => (

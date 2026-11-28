@@ -17,7 +17,7 @@ description: Generate, retouch, optimize, validate and integrate premium photore
 - Inspect image for identity, materials, geometry, unwanted elements, background consistency, sharpness and viewpoint variety. Record uncertain details for review; don't publish unverified results.
 
 ## Optimize and store
-- Use Sharp or Pillow: 1600x1600, sRGB WebP, approximately 100–300 KB when practical; preserve detail and aspect ratio. Padding rather than stretching. Verify actual dimensions, MIME, file size and decode.
+- Use Sharp or Pillow: 1600x1200, sRGB WebP, approximately 100–300 KB when practical; preserve detail and aspect ratio. Padding rather than stretching. Verify actual dimensions, MIME, file size and decode.
 - Save public/images/products/catalogue/<slug>/01.webp, 02.webp, 03.webp. Never overwrite originals.
 - Update the manifest only for actual completed work: reference paths, generation type, final paths, dimensions, file sizes, QC, integration and completion. Retain pending/blocked statuses and reasons.
 

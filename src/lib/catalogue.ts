@@ -1,3 +1,5 @@
+import { studioImages } from "./studio-images";
+
 // Single source of truth for product, category, division, image and editorial data.
 // Keep this module browser-safe: it is shared by server and client components.
 import { paths } from "./seo";
@@ -112,6 +114,7 @@ export type Product = {
   slug: string;
   name: string;
   images: [ProductImage, ...ProductImage[]];
+  sourcePhotos?: ProductImage[];
   categories: string[];
   description: string;
   features: string[];
@@ -153,6 +156,13 @@ const photographedProducts: Product[] = photographedFamilies.flatMap((family) =>
       label: "Fixture view",
       representative: false,
     };
+    const [primary, ...alternateViews] = studioImages(photo.image, name, false);
+    const sourcePhotos = Array.from({ length: photo.photoCount - 1 }, (_, i) => ({
+      ...cover,
+      src: fixturePhoto(`${photo.image}-${i + 2}`),
+      alt: `${name}, original photograph ${i + 1}`,
+      label: `Original photograph ${i + 1}`,
+    }));
     return {
       slug: photo.image,
       name,
@@ -165,14 +175,11 @@ const photographedProducts: Product[] = photographedFamilies.flatMap((family) =>
       features: [],
       applications: "",
       images: [
-        cover,
-        ...Array.from({ length: photo.photoCount - 1 }, (_, i) => ({
-          ...cover,
-          src: fixturePhoto(`${photo.image}-${i + 2}`),
-          alt: `${name}, photo ${i + 2}`,
-          label: `Photo ${i + 2}`,
-        })),
+        primary ?? cover,
+        ...alternateViews,
+        ...(alternateViews.length >= 2 ? [] : sourcePhotos),
       ],
+      sourcePhotos: primary ? [cover, ...sourcePhotos] : sourcePhotos,
       wattages: photo.wattage ? [photo.wattage] : undefined,
       specifications: photo.rating
         ? [{ name: "IP rating", value: photo.rating }]
@@ -313,11 +320,16 @@ const approvedPhotos: Partial<Record<ArchitecturalSlug, ArchitecturalPhoto>> = O
 
 export const architecturalProducts = architecturalProductTypes.map(item => {
   const photo = approvedPhotos[item.slug];
+  const studio = studioImages(item.slug, item.name, true);
+  const original = photo && { ...photo, src: photo.src ?? `/images/products/architectural/${item.slug}.webp` };
+  const primary = studio[0];
+  const images: [ProductImage, ...ProductImage[]] | undefined = primary
+    ? [primary, ...studio.slice(1)]
+    : original && [{ ...original, label: "Product reference" }];
   return {
     ...item,
-    image: photo
-      ? { ...photo, src: photo.src ?? `/images/products/architectural/${item.slug}.webp` }
-      : undefined,
+    images,
+    image: primary && original ? { ...original, ...primary } : original,
   };
 });
 

@@ -49,7 +49,7 @@
 .image {
   position: relative;
   aspect-ratio: 4 / 3;
-  background: #0b2e57;
+  background: #002652;
   overflow: hidden;
 }
 .image img { object-fit: contain; object-position: center; }
@@ -71,7 +71,7 @@
   .all { font-size: .72rem; gap: 3px; }
   .all svg { width: 13px; height: 13px; }
   .card { border-radius: 8px; }
-  .image { aspect-ratio: 1 / 1; }
+  .image { aspect-ratio: 4 / 3; }
   .copy { padding: 9px; gap: 4px; }
   .copy h3 { font-size: clamp(.85rem, 3.4vw, 1.05rem); }
   .copy p { font-size: .72rem; line-height: 1.35; }

@@ -48,7 +48,7 @@ export default async function Page({ params }: Params) {
       ]} />
       <section className={`detail-grid catalogue-detail-motion ${detailStyles.detail}`} aria-labelledby="fixture-title">
         <div className={detailStyles.mediaColumn}>
-        {item.image && <Gallery images={[{ src: item.image.src, alt: item.image.alt, label: "Product reference", representative: item.image.representative }]} />}
+        {item.images && <Gallery images={item.images} />}
         <div className={detailStyles.specifications}>
           <h2 id="specifications-title">Product information</h2>
           <table className="product-spec-table">
