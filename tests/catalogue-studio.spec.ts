@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
-import { readFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { readFile, readdir } from "node:fs/promises";
 import sharp from "sharp";
 import { architecturalProducts, publishedProducts } from "../src/lib/catalogue";
 
@@ -8,17 +9,26 @@ const entries = [
   ...architecturalProducts.map(p => ({ slug: p.slug, images: p.images ?? [] })),
 ];
 
-test("every catalogue entry has three individually encoded studio views", async () => {
+test("the catalogue contains exactly three distinct studio views per product", async () => {
+  const root = "public/images/products/catalogue";
+  const digest = new Set<string>();
+  expect(entries).toHaveLength(40);
+  expect((await readdir(root)).sort()).toEqual(entries.map(entry => entry.slug).sort());
   for (const { slug, images } of entries) {
-    const studio = images.filter(image => image.src.startsWith(`/images/products/catalogue/${slug}/`));
-    expect(studio.length, slug).toBeGreaterThanOrEqual(3);
-    expect(new Set(studio.map(image => image.src)).size).toBe(studio.length);
-    for (const image of studio) {
+    expect((await readdir(`${root}/${slug}`)).sort()).toEqual(["01.webp", "02.webp", "03.webp"]);
+    expect(images.map(image => image.src)).toEqual(
+      ["01", "02", "03"].map(view => `/images/products/catalogue/${slug}/${view}.webp`),
+    );
+    expect(new Set(images.map(image => image.label)).size).toBe(3);
+    for (const image of images) {
       expect(image.alt).toContain(",");
-      const asset = await sharp(await readFile(`public${image.src}`)).metadata();
+      const bytes = await readFile(`public${image.src}`);
+      digest.add(createHash("sha256").update(bytes).digest("hex"));
+      const asset = await sharp(bytes).metadata();
       expect([asset.format, asset.width, asset.height]).toEqual(["webp", 1600, 1200]);
     }
   }
+  expect(digest.size).toBe(120);
 });
 
 const widths = [320, 360, 375, 390, 430, 600, 768, 1024, 1280, 1440, 1920];

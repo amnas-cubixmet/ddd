@@ -4,7 +4,7 @@
   "sourceTree": "ae2bcc6669bf5512ddaa1cf215a304e5978e8990",
   "confirmedProducts": 40,
   "targetImages": 120,
-  "completedImages": 124,
+  "completedImages": 120,
   "referenceFileCount": 149,
   "standard": {
     "background": "#002652",
@@ -32,8 +32,7 @@
       "targetPaths": [
         "public/images/products/catalogue/deep-reflector/01.webp",
         "public/images/products/catalogue/deep-reflector/02.webp",
-        "public/images/products/catalogue/deep-reflector/03.webp",
-        "public/images/products/catalogue/deep-reflector/04.webp"
+        "public/images/products/catalogue/deep-reflector/03.webp"
       ],
       "imageDimensions": {
         "width": 1600,
@@ -42,8 +41,7 @@
       "imageFileSizes": {
         "01.webp": 108448,
         "02.webp": 64448,
-        "03.webp": 131740,
-        "04.webp": 93866
+        "03.webp": 131740
       },
       "qualityControlStatus": "reviewed",
       "websiteIntegrationStatus": "integrated",
@@ -591,8 +589,7 @@
       "targetPaths": [
         "public/images/products/catalogue/round-black-grouped/01.webp",
         "public/images/products/catalogue/round-black-grouped/02.webp",
-        "public/images/products/catalogue/round-black-grouped/03.webp",
-        "public/images/products/catalogue/round-black-grouped/04.webp"
+        "public/images/products/catalogue/round-black-grouped/03.webp"
       ],
       "imageDimensions": {
         "width": 1600,
@@ -601,8 +598,7 @@
       "imageFileSizes": {
         "01.webp": 210260,
         "02.webp": 55368,
-        "03.webp": 130290,
-        "04.webp": 201004
+        "03.webp": 130290
       },
       "qualityControlStatus": "reviewed",
       "websiteIntegrationStatus": "integrated",
@@ -671,8 +667,7 @@
       "targetPaths": [
         "public/images/products/catalogue/round-silver-multilens/01.webp",
         "public/images/products/catalogue/round-silver-multilens/02.webp",
-        "public/images/products/catalogue/round-silver-multilens/03.webp",
-        "public/images/products/catalogue/round-silver-multilens/04.webp"
+        "public/images/products/catalogue/round-silver-multilens/03.webp"
       ],
       "imageDimensions": {
         "width": 1600,
@@ -681,8 +676,7 @@
       "imageFileSizes": {
         "01.webp": 170892,
         "02.webp": 84878,
-        "03.webp": 195578,
-        "04.webp": 160426
+        "03.webp": 160426
       },
       "qualityControlStatus": "reviewed",
       "websiteIntegrationStatus": "integrated",
@@ -856,8 +850,7 @@
       "targetPaths": [
         "public/images/products/catalogue/linear-single/01.webp",
         "public/images/products/catalogue/linear-single/02.webp",
-        "public/images/products/catalogue/linear-single/03.webp",
-        "public/images/products/catalogue/linear-single/04.webp"
+        "public/images/products/catalogue/linear-single/03.webp"
       ],
       "imageDimensions": {
         "width": 1600,
@@ -866,8 +859,7 @@
       "imageFileSizes": {
         "01.webp": 123912,
         "02.webp": 59594,
-        "03.webp": 149464,
-        "04.webp": 110658
+        "03.webp": 149464
       },
       "qualityControlStatus": "reviewed",
       "websiteIntegrationStatus": "integrated",
@@ -1086,7 +1078,7 @@
       "imageFileSizes": {
         "01.webp": 56040,
         "02.webp": 21506,
-        "03.webp": 39758
+        "03.webp": 28194
       },
       "qualityControlStatus": "reviewed",
       "websiteIntegrationStatus": "integrated",
@@ -1116,7 +1108,7 @@
       },
       "imageFileSizes": {
         "01.webp": 33060,
-        "02.webp": 14124,
+        "02.webp": 13732,
         "03.webp": 40434
       },
       "qualityControlStatus": "reviewed",
@@ -1147,7 +1139,7 @@
       },
       "imageFileSizes": {
         "01.webp": 57826,
-        "02.webp": 38812,
+        "02.webp": 25706,
         "03.webp": 39704
       },
       "qualityControlStatus": "reviewed",

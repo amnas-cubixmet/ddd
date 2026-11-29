@@ -7,12 +7,13 @@ const views = new Map(
     .map(product => [product.slug, product.targetPaths]),
 );
 const architecturalLabels = ["Optical face", "Side profile", "Mounting view"];
-const photographedLabels = ["Catalogue front view", "Side profile", "Mounting view", "Retouched source photograph"];
+const photographedLabels = ["Catalogue front view", "Side profile", "Mounting view"];
 
 const alternateLabels: Record<string, string[]> = {
   "magnetic-track-light": ["Optical face", "Head-on optical view", "Track and mounting view"],
-  "pendant-light": ["Optical face", "Low three-quarter view", "Overhead mounting view"],
-  "linear-light": ["Optical face", "Side profile", "Alternate three-quarter view"],
+  "pendant-light": ["Optical face", "Side profile", "Overhead mounting view"],
+
+  "round-silver-multilens": ["Catalogue front view", "Side profile", "Driver and bracket view"],
   "profile-light": ["Optical face", "Side profile", "Channel cross-section"],
 };
 
